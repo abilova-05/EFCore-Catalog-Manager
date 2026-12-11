@@ -2,8 +2,11 @@
 using Repository.Data;
 using Service.Services;
 using Repository.Repositories;
+Console.OutputEncoding = System.Text.Encoding.UTF8;
+Console.InputEncoding = System.Text.Encoding.UTF8;
 
 AppDbContext context = new AppDbContext();
+context.Database.EnsureCreated();
 
 LaptopRepository laptopRepo = new LaptopRepository(context);
 DirectorRepository directorRepo = new DirectorRepository(context);
