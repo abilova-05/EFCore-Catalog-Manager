@@ -1,5 +1,6 @@
 ﻿using ConsoleApp1.Domain.Models;
 using Repository.Data;
+using Repository.Repositories;
 
 namespace Repository.Repositories
 {
